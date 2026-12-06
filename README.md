@@ -84,6 +84,16 @@ Veikimo logika (`MeteoRepository`):
 
 ## 5. Projekto architektūra ir pagrindinių klasių paskirtis
 
+### Duomenų srauto schema
+```text
+UI (MapActivity / ForecastBottomSheetController)
+  └──▶ MeteoRepository (TTL patikra, asinchroninis vykdymas)
+         ├──▶ Lokali SQLite talpykla (MeteoDbHelper / meteo_cache.db)
+         └──▶ Nuotolinis API (MeteoApiClient + Firebase ID Token) ──▶ api.meteo.lt
+```
+
+> **Pastaba dėl Firebase konfigūracijos:** norint sukompiliuoti ir paleisti projektą savo aplinkoje, į `app/` katalogą būtina įkelti savo Firebase projekto `google-services.json` failą (su įjungtu *Email/Password* autentifikacijos metodu).
+
 Projektas suskirstytas į aiškius sluoksnius pakete `com.example.mapapiapp`:
 
 ### Pagrindinė aplikacija ir ekranai (`com.example.mapapiapp`)
