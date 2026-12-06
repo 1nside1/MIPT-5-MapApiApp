@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "480006371099",
+    "project_id": "mipt-5-mapapp",
+    "storage_bucket": "mipt-5-mapapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480006371099:android:a2f78bbd55bd72107d05be",
+        "android_client_info": {
+          "package_name": "com.example.mapapiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFiHP-RHHcfMoO2noNuEYqn2ON3IzKxGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

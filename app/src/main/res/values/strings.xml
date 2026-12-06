@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">MeteoMap</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome to MeteoMap</string>
+    <string name="login_subtitle">Sign in or create an account to explore weather stations and forecasts across Lithuania.</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_register">Create Account</string>
+    <string name="error_invalid_email">Enter a valid email address.</string>
+    <string name="error_short_password">Password must be at least %1$d characters.</string>
+    <string name="error_email_in_use">An account with this email already exists.</string>
+    <string name="error_user_not_found">No account found for this email.</string>
+    <string name="error_invalid_credentials">Incorrect email or password.</string>
+    <string name="error_network">Network error. Check your internet connection.</string>
+    <string name="error_auth_generic">Authentication failed. Please try again.</string>
+
+    <!-- Map & Filters -->
+    <string name="action_logout">Logout</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="hint_search_place">Search place by name</string>
+    <string name="hint_municipality">Municipality</string>
+    <string name="filter_all_municipalities">All municipalities</string>
+    <string name="status_loading_places">Loading places…</string>
+    <string name="status_places_count">%1$d places</string>
+    <string name="status_places_count_cached">%1$d places (cached)</string>
+    <string name="status_places_unavailable">Places unavailable</string>
+    <string name="error_places_load">Could not load places: %1$s</string>
+    <string name="warning_offline_cache">Offline or API error (%1$s). Showing cached data.</string>
+
+    <!-- Forecast Bottom Sheet -->
+    <string name="forecast_upcoming_header">Upcoming forecast (48 h)</string>
+    <string name="forecast_feels_like">Feels like %1$.1f°C • %2$s</string>
+    <string name="forecast_current_metrics">Wind: %1$.1f m/s (gust %2$.1f) • Humidity: %3$d%% • Precip: %4$.1f mm • %5$d hPa</string>
+    <string name="forecast_row_details">%1$.1f m/s • %2$.1f mm • %3$d%%</string>
+    <string name="forecast_source_cache">From local SQLite cache • %1$s</string>
+    <string name="forecast_source_live">Updated from meteo.lt • %1$s</string>
+    <string name="error_forecast_load">Could not load forecast: %1$s</string>
+    <string name="error_forecast_empty">No forecast entries available for this place.</string>
+
+    <!-- Weather conditions (meteo.lt conditionCode) -->
+    <string name="cond_clear">Clear</string>
+    <string name="cond_partly_cloudy">Partly cloudy</string>
+    <string name="cond_cloudy_sunny_intervals">Variable cloudiness</string>
+    <string name="cond_cloudy">Cloudy</string>
+    <string name="cond_thunder">Thunder</string>
+    <string name="cond_isolated_thunderstorms">Isolated thunderstorms</string>
+    <string name="cond_thunderstorms">Thunderstorms</string>
+    <string name="cond_heavy_rain_thunderstorms">Heavy rain with thunderstorms</string>
+    <string name="cond_light_rain">Light rain</string>
+    <string name="cond_rain">Rain</string>
+    <string name="cond_heavy_rain">Heavy rain</string>
+    <string name="cond_light_sleet">Light sleet</string>
+    <string name="cond_sleet">Sleet</string>
+    <string name="cond_freezing_rain">Freezing rain</string>
+    <string name="cond_hail">Hail</string>
+    <string name="cond_light_snow">Light snow</string>
+    <string name="cond_snow">Snow</string>
+    <string name="cond_heavy_snow">Heavy snow</string>
+    <string name="cond_fog">Fog</string>
+    <string name="cond_unknown">Unknown conditions</string>
+</resources>
