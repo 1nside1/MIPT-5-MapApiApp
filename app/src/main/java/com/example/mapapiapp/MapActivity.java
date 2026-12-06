@@ -235,6 +235,7 @@ public class MapActivity extends AppCompatActivity {
 
     private void configureMap() {
         mapView.setTileSource(createEsriWorldStreetMapTileSource());
+        mapView.setTilesScaledToDpi(true);
         mapView.getTileProvider().clearTileCache();
         mapView.setMultiTouchControls(true);
         mapView.getZoomController().setVisibility(CustomZoomButtonsController.Visibility.SHOW_AND_FADEOUT);
